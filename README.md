@@ -272,5 +272,4 @@ Feedstock Maintainers
 
 * [@charavelg](https://github.com/charavelg/)
 * [@rtavenar](https://github.com/rtavenar/)
-* [@rth](https://github.com/rth/)
 

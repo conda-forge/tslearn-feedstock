@@ -1,6 +1,6 @@
 {% set name = "tslearn" %}
-{% set version = "0.10.0" %}
-{% set sha256 = "d37147e49499f3c2b9b4f7f740c0f3ef67a3b69bf352ca6eadea532a0ab43d61" %}
+{% set version = "0.11.0" %}
+{% set sha256 = "83aa30459e8ad0e555f36dbf2b248b7cda7818bb5505290f3ac0c481d6aa72cf" %}
 
 
 package:
